@@ -1,5 +1,16 @@
 # Changelog
 
+## [1.0.9](https://github.com/RockefellerArchiveCenter/data_transform/compare/v1.0.8...v1.0.9) (2026-12-07)
+
+
+### Bug Fixes
+
+* **deps:** Scheduled dependency updates ([a3ba942](https://github.com/RockefellerArchiveCenter/data_transform/commit/a3ba942a09a136a5d99b2430d88d9b74ac4c74f2))
+* **deps:** Scheduled dependency updates ([a3ba942](https://github.com/RockefellerArchiveCenter/data_transform/commit/a3ba942a09a136a5d99b2430d88d9b74ac4c74f2))
+* **deps:** Scheduled dependency updates ([ac43dae](https://github.com/RockefellerArchiveCenter/data_transform/commit/ac43dae20383fd53c1ef0e84e0e2512d1d4bd42b))
+* **deps:** Scheduled dependency updates ([ac43dae](https://github.com/RockefellerArchiveCenter/data_transform/commit/ac43dae20383fd53c1ef0e84e0e2512d1d4bd42b))
+* **deps:** Scheduled dependency updates ([9b65ab3](https://github.com/RockefellerArchiveCenter/data_transform/commit/9b65ab300df5e73ef4c4ff58f745e35958d8e34e))
+
 ## [1.0.8](https://github.com/RockefellerArchiveCenter/data_transform/compare/v1.0.7...v1.0.8) (2026-11-03)
 
 
